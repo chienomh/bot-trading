@@ -1,0 +1,6 @@
+python-binance
+pandas
+ta
+schedule
+python-dotenv
+requests
